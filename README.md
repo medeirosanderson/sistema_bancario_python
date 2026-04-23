@@ -1,4 +1,3 @@
-[README_sistema_bancario_python.md](https://github.com/user-attachments/files/26996230/README_sistema_bancario_python.md)
 # 🏦 Sistema Bancário em Python
 
 Projeto desenvolvido em Python com o objetivo de simular operações básicas de um sistema bancário, como depósito, saque e visualização de extrato.
